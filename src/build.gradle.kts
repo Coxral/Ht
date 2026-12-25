@@ -6,7 +6,12 @@ plugins {
 android {
     namespace = "eu.kanade.tachiyomi.extension.tr.hentaiturk"
     compileSdk = 35
-
+        sourceSets {
+        getByName("main") {
+            manifest.srcFile("main/AndroidManifest.xml")
+            java.srcDirs("main/java")
+        }
+    }
     defaultConfig {
         applicationId = "eu.kanade.tachiyomi.extension.tr.hentaiturk"
         minSdk = 26
